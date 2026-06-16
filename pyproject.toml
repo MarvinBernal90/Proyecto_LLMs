@@ -1,0 +1,18 @@
+[project]
+name = "llms"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=2.8.0",
+    "ipykernel>=7.3.0",
+    "langchain-text-splitters>=1.1.2",
+    "openai>=2.41.1",
+    "pandas>=3.0.3",
+    "pypdf>=6.13.2",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.58.0",
+    "tqdm>=4.68.2",
+]

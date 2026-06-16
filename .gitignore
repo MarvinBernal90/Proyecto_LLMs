@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Jupyter Notebooks (Temporales de autoguardado)
+.ipynb_checkpoints/
+
+# IDEs y Editores de código
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+
+# Base de datos vectorial 
+chroma_db/
+
+# Data original 
+data/
+
+# Archivos de registro y trazas (Logs)
+logs/
+*.log
