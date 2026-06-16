@@ -32,6 +32,7 @@ El repositorio sigue una organización limpia y modular, separando la configurac
 ├── .env                     # Clave privada de la API de Google Gemini (Secreta)
 ├── .gitignore               # Filtro de archivos basura y binarios para el repositorio
 ├── app.py                   # Aplicación principal e Interfaz Gráfica (Streamlit)
+├── Informe_Final.md         # Informe de evaluación, casos límite y análisis crítico
 ├── pyproject.toml           # Gestión de dependencias (Generada por uv)
 ├── uv.lock                  # Bloqueo de versiones exactas de las librerías
 └── README.md                # Documentación del proyecto
