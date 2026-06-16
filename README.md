@@ -43,8 +43,8 @@ Este proyecto utiliza uv, un gestor de paquetes de Python extremadamente rápido
 
 1. Clonar el repositorio y entrar en la carpeta
 ```Bash
-git clone <url-de-tu-repositorio>
-cd LLMs
+git clone [https://github.com/MarvinBernal90/Proyecto_LLMs](https://github.com/MarvinBernal90/Proyecto_LLMs)
+cd Proyecto_LLMs
 ```
 
 2. Configurar las variables de entorno
